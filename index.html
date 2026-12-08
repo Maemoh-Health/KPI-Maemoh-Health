@@ -5,16 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5faf7">
   <title>KPI แม่เมาะ 2569</title>
-  <link rel="stylesheet" href="assets/app.css?v=2">
+  <link rel="stylesheet" href="assets/app.css?v=3">
   <script type="module" src="assets/app.js"></script>
+  <script type="module" src="assets/nav.js"></script>
 </head>
 <body data-page="excel">
   <div class="shell">
     <aside class="sidebar">
       <a class="brand" href="index.html"><img class="moph-logo" style="width:46px;height:46px;object-fit:contain;flex:none;border-radius:50%;background:#fff;border:1px solid #e3ece7;padding:2px" src="https://pr.moph.go.th/assets/themes/website/assets/images/logo-pr.png" alt="ตรากระทรวงสาธารณสุข"><span class="brand-name">MAE MOH<br><small>HEALTH KPI</small></span></a>
-      <p class="nav-label">แดชบอร์ด</p>
-      <a class="nav-link active" href="index.html"><span>◫</span> ภาพรวม KPI 2569</a>
-      <a class="nav-link" href="hdc.html"><span>⌁</span> ตัวชี้วัดจาก HDC</a>
+      <button class="sidebar-toggle" type="button" aria-expanded="true" aria-controls="primaryNav" title="ซ่อนหรือแสดงเมนู">☰ <span>ซ่อนเมนู</span></button>
+      <nav id="primaryNav" class="nav-groups" aria-label="เมนูหลัก">
+        <a class="nav-link nav-top" href="index.html"><span>◫</span> ภาพรวม KPI 2569</a>
+        <a class="nav-link nav-top" href="hdc.html"><span>⌁</span> ตัวชี้วัดจาก HDC</a>
+        <details class="nav-group" open><summary>จัดกลุ่มตามยุทธศาสตร์</summary>
+          <a class="nav-link nav-sub" href="index.html?strategy=1">ยุทธศาสตร์ที่ 1</a>
+          <a class="nav-link nav-sub" href="index.html?strategy=2">ยุทธศาสตร์ที่ 2</a>
+          <a class="nav-link nav-sub" href="index.html?strategy=3">ยุทธศาสตร์ที่ 3</a>
+          <a class="nav-link nav-sub" href="index.html?strategy=4">ยุทธศาสตร์ที่ 4</a>
+          <a class="nav-link nav-sub" href="index.html?strategy=5">ยุทธศาสตร์ที่ 5</a>
+        </details>
+        <details class="nav-group"><summary>จัดกลุ่มตามกลุ่มวัย</summary>
+          <a class="nav-link nav-sub" href="hdc.html?age=children">เด็กและวัยเรียน</a>
+          <a class="nav-link nav-sub" href="hdc.html?age=pregnancy">แม่และทารก</a>
+          <a class="nav-link nav-sub" href="hdc.html?age=working">วัยทำงาน</a>
+          <a class="nav-link nav-sub" href="hdc.html?age=elderly">ผู้สูงอายุ</a>
+        </details>
+        <a class="nav-link nav-top" href="settings.html"><span>⚙</span> ตั้งค่า</a>
+      </nav>
       <div class="sidebar-bottom"><span class="dot"></span><span>ข้อมูลจากไฟล์แผน KPI</span></div>
     </aside>
 
