@@ -1,4 +1,4 @@
-import {supabase} from './supabase-client.js';
+import {supabase} from './supabase-client.js?v=2';
 export const ALLOWED_EMAIL='nukoonnusuk15@gmail.com';
 export async function currentUser(){try{const {data,error}=await supabase.auth.getUser();if(error||!data.user)return null;if((data.user.email||'').toLowerCase()!==ALLOWED_EMAIL){await supabase.auth.signOut();return null}return data.user}catch{return null}}
 export async function requireLogin(){const user=await currentUser();if(!user){location.replace('login.html?next=settings.html');return null}return user}
