@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5faf7">
+  <title>KPI แม่เมาะ 2569</title>
+  <link rel="stylesheet" href="assets/app.css">
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body data-page="excel">
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">ม</span><span>MAE MOH<br><small>HEALTH KPI</small></span></a>
+      <p class="nav-label">แดชบอร์ด</p>
+      <a class="nav-link active" href="index.html"><span>◫</span> ภาพรวม KPI 2569</a>
+      <a class="nav-link" href="hdc.html"><span>⌁</span> ตัวชี้วัดจาก HDC</a>
+      <div class="sidebar-bottom"><span class="dot"></span><span>ข้อมูลจากไฟล์แผน KPI</span></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="eyebrow">MAE MOH · PERFORMANCE</p><h1>ภาพรวมตัวชี้วัด</h1><p class="subhead">ประเมินผลการดำเนินงานตามแผนยุทธศาสตร์ ปีงบประมาณ 2569</p></div>
+        <div class="top-actions"><span id="sourceStatus" class="status-pill">กำลังอ่านข้อมูล</span><button id="refreshButton" class="button button-secondary" type="button">รีเฟรชข้อมูล</button></div>
+      </header>
+
+      <section class="notice"><span class="notice-icon">i</span><div><strong>ข้อมูลจากไฟล์ KPI Maemoh ปี 2569</strong><span>ยอดสรุปตามข้อมูลใน workbook · snapshot ณ 30 กันยายน 2569</span></div><a href="hdc.html" class="text-link">เปิดหน้า HDC →</a></section>
+
+      <section class="metric-grid" aria-label="สรุปตัวชี้วัด">
+        <article class="metric-card"><div class="metric-label">ตัวชี้วัดทั้งหมด</div><div id="totalCount" class="metric-value">—</div><div class="metric-note">จากแผนยุทธศาสตร์ 5 ด้าน</div></article>
+        <article class="metric-card metric-good"><div class="metric-label">ผ่านเกณฑ์</div><div id="passCount" class="metric-value">—</div><div id="passShare" class="metric-note">—</div></article>
+        <article class="metric-card metric-bad"><div class="metric-label">ไม่ผ่านเกณฑ์</div><div id="failCount" class="metric-value">—</div><div id="failShare" class="metric-note">—</div></article>
+        <article class="metric-card metric-neutral"><div class="metric-label">ยังไม่ระบุสถานะ</div><div id="missingCount" class="metric-value">—</div><div class="metric-note">ควรตรวจข้อมูลก่อนสรุปผล</div></article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head"><div><p class="eyebrow">STRATEGY SCORECARD</p><h2>ผลตามยุทธศาสตร์</h2></div><span class="panel-caption">สัดส่วนตัวชี้วัดที่ผ่าน</span></div>
+        <div id="strategyChart" class="strategy-list" aria-live="polite"></div>
+      </section>
+
+      <section class="panel detail-panel">
+        <div class="panel-head"><div><p class="eyebrow">INDICATOR REVIEW</p><h2>ติดตามตัวชี้วัด</h2></div><span id="resultCount" class="panel-caption"></span></div>
+        <div class="filters">
+          <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="ค้นหาชื่อตัวชี้วัดหรือประเด็น" autocomplete="off"></label>
+          <select id="strategyFilter" aria-label="กรองตามยุทธศาสตร์"><option value="all">ทุกยุทธศาสตร์</option><option value="1">ยุทธศาสตร์ที่ 1</option><option value="2">ยุทธศาสตร์ที่ 2</option><option value="3">ยุทธศาสตร์ที่ 3</option><option value="4">ยุทธศาสตร์ที่ 4</option><option value="5">ยุทธศาสตร์ที่ 5</option></select>
+          <select id="statusFilter" aria-label="กรองตามสถานะ"><option value="all">ทุกสถานะ</option><option value="ผ่าน">ผ่าน</option><option value="ไม่ผ่าน">ไม่ผ่าน</option><option value="ไม่ระบุ">ไม่ระบุ</option></select>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>ยุทธศาสตร์ / ประเด็น</th><th>ตัวชี้วัด</th><th>เป้าหมาย</th><th>ล่าสุด</th><th>สถานะ</th></tr></thead><tbody id="indicatorRows"><tr><td colspan="5" class="empty-state">กำลังโหลดข้อมูล…</td></tr></tbody></table></div>
+      </section>
+      <footer>แหล่งข้อมูล: KPI Maemoh_2569.xlsx · หน้า dashboard นี้แสดงผลสรุป ไม่แทนการตรวจสอบต้นทาง</footer>
+    </main>
+  </div>
+</body>
+</html>
+
