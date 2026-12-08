@@ -1,4 +1,4 @@
-import {ALLOWED_EMAIL,currentUser,signIn} from './auth.js';
+import {ALLOWED_EMAIL,currentUser,signIn} from './auth.js?v=2';
 const form=document.getElementById('loginForm'),msg=document.getElementById('loginMessage'),button=document.getElementById('loginButton');
 form.email.value=ALLOWED_EMAIL;
 const next=new URLSearchParams(location.search).get('next')==='settings.html'?'settings.html':'settings.html';
