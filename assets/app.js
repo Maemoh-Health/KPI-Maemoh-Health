@@ -90,8 +90,9 @@ function sum(values) { const nums = values.map(Number).filter(Number.isFinite); 
 function evaluateHdc(kpi, dataset, facilities) {
   const allowed = facilities.filter(f => f.active && (kpi.scope === 'AREA' ? f.area_unit : kpi.scope === 'SERVICE' ? f.service_unit : kpi.scope === 'QUALITY' ? (kpi.eligible_units || []).includes(f.facility_code) : true));
   const rosterDate = facilities.reduce((latest,f) => !latest || Date.parse(f.valid_after||0)>Date.parse(latest) ? f.valid_after : latest, null);
+  const rosterVersion = facilities[0]?.roster_version;
   if (dataset && Object.hasOwn(dataset, 'value')) {
-    if (rosterDate && (!dataset.fetched_at || Date.parse(dataset.fetched_at) < Date.parse(rosterDate))) {
+    if ((rosterVersion && dataset.facility_roster_version !== rosterVersion) || (rosterDate && (!dataset.fetched_at || Date.parse(dataset.fetched_at) < Date.parse(rosterDate)))) {
       return {...dataset,value:null,status:'missing',complete:0,expected:allowed.length,scope_stale:true};
     }
     const value = dataset.value === null || !Number.isFinite(Number(dataset.value)) ? null : Number(dataset.value);
