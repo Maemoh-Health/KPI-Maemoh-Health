@@ -64,6 +64,8 @@ function renderExcel() {
     return `<div class="strategy-row"><div class="strategy-label">ยุทธศาสตร์ที่ ${index + 1}<span class="strategy-meta">ผ่าน ${passed} จาก ${group.length} ตัวชี้วัด</span></div><div class="progress"><span style="width:${percent(passed, group.length)}%"></span></div><div class="strategy-pct">${numberText(percent(passed, group.length))}%</div></div>`;
   }).join('');
   const search = $('searchInput'), strategy = $('strategyFilter'), status = $('statusFilter');
+  const requestedStrategy=new URLSearchParams(location.search).get('strategy');
+  if(requestedStrategy && [...strategy.options].some(option=>option.value===requestedStrategy)) strategy.value=requestedStrategy;
   const filter = () => {
     const term = search.value.trim().toLocaleLowerCase('th');
     const items = indicators.filter(row => (strategy.value === 'all' || String(row.strategy) === strategy.value)
@@ -121,6 +123,7 @@ function evaluateHdc(kpi, dataset, facilities) {
   }
   return {value,numerator,denominator,status,expected:allowed.length,complete:allowed.filter(f=>rows.some(row=>String(row.hospcode).padStart(5,'0')===f.facility_code)).length,sourceDate:dataset?.source_date};
 }
+function ageMatch(item,age){const c=item.category||'',n=item.name||'';if(age==='children')return ['วัคซีนเด็ก','โภชนาการ'].includes(c)||/เด็ก|ทารก/.test(n);if(age==='pregnancy')return c==='แม่และเด็ก'||/ตั้งครรภ์|ฝากครรภ์|ทารก|หลังคลอด/.test(n);if(age==='working')return c==='NCD'||/35 ปี|วัยทำงาน/.test(n);if(age==='elderly')return c==='ผู้สูงอายุ'||/สูงอายุ|60 ปี/.test(n);return true;}
 function renderHdc() {
   const snapshot = state.hdc;
   const master = state.hdcMaster || [];
@@ -143,8 +146,9 @@ function renderHdc() {
     const term=search.value.trim().toLocaleLowerCase('th');
     const rows=metrics.filter(item=>(category.value==='all'||item.category===category.value)
       &&(status.value==='all'||item.result.status===status.value)
-      &&(!term||`${item.category} ${item.name}`.toLocaleLowerCase('th').includes(term)));
-    $('indicatorRows').innerHTML=rows.length?rows.map(item=>`<tr><td><span class="indicator-area">${html(item.category||'')}</span><div class="indicator-title">${html(item.name)}</div></td><td class="value-cell">${numberText(item.result.value)} ${html(item.unit||'')}</td><td class="target-cell">${Array.isArray(item.target)?html(item.target.join('–')):numberText(item.target)} ${html(item.unit||'')}</td><td>${numberText(item.result.complete)} / ${numberText(item.result.expected)} แห่ง</td><td>${badge(item.result.status)}</td></tr>`).join(''):'<tr><td colspan="5" class="empty-state">ไม่พบข้อมูลตามเงื่อนไข</td></tr>';
+      &&(!term||`${item.category} ${item.name}`.toLocaleLowerCase('th').includes(term))
+      &&(!new URLSearchParams(location.search).has('age')||ageMatch(item,new URLSearchParams(location.search).get('age'))));
+    $('indicatorRows').innerHTML=rows.length?rows.map(item=>`<tr class="clickable-row"><td><span class="indicator-area">${html(item.category||'')}</span><a class="indicator-title indicator-link" href="indicator.html?id=${encodeURIComponent(item.kpi_id)}">${html(item.name)}</a></td><td class="value-cell">${numberText(item.result.value)} ${html(item.unit||'')}</td><td class="target-cell">${Array.isArray(item.target)?html(item.target.join('–')):numberText(item.target)} ${html(item.unit||'')}</td><td>${numberText(item.result.complete)} / ${numberText(item.result.expected)} แห่ง</td><td>${badge(item.result.status)}</td></tr>`).join(''):'<tr><td colspan="5" class="empty-state">ไม่พบข้อมูลตามเงื่อนไข</td></tr>';
   };
   for(const el of [search,category,status])el.addEventListener(el===search?'input':'change',filter);
   filter();
