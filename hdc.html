@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5faf7">
+  <title>KPI จาก HDC · แม่เมาะ</title>
+  <link rel="stylesheet" href="assets/app.css">
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body data-page="hdc">
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">ม</span><span>MAE MOH<br><small>HEALTH KPI</small></span></a>
+      <p class="nav-label">แดชบอร์ด</p>
+      <a class="nav-link" href="index.html"><span>◫</span> ภาพรวม KPI 2569</a>
+      <a class="nav-link active" href="hdc.html"><span>⌁</span> ตัวชี้วัดจาก HDC</a>
+      <div class="sidebar-bottom"><span class="dot dot-warn"></span><span>เรียก HDC ผ่านงานเบื้องหลัง</span></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="eyebrow">HDC OPEN DATA · MOPH</p><h1>ตัวชี้วัดจาก HDC</h1><p class="subhead">ข้อมูลถูกเก็บเป็น snapshot ใน Supabase เพื่อลดการเรียก API ซ้ำและรอโหลดนาน</p></div>
+        <div class="top-actions"><span id="sourceStatus" class="status-pill">กำลังอ่านข้อมูล</span><button id="refreshButton" class="button button-primary" type="button">ขออัปเดต HDC</button></div>
+      </header>
+      <section class="notice notice-warn"><span class="notice-icon">↻</span><div><strong id="syncHeadline">กำลังตรวจสถานะข้อมูล</strong><span id="syncDetail">ระบบจะแสดง snapshot ล่าสุดระหว่างรอคิว ไม่ดึง HDC จากเบราว์เซอร์</span></div><span id="jobStatus" class="job-status">—</span></section>
+      <section class="metric-grid metric-grid-three">
+        <article class="metric-card"><div class="metric-label">ตัวชี้วัดในชุดข้อมูล</div><div id="hdcTotal" class="metric-value">—</div><div class="metric-note">ค่าเป้าหมายปี 2569</div></article>
+        <article class="metric-card metric-good"><div class="metric-label">ผ่านเป้าหมาย</div><div id="hdcPass" class="metric-value">—</div><div class="metric-note">ประเมินจากยอดรวมตามสูตร KPI</div></article>
+        <article class="metric-card metric-bad"><div class="metric-label">ต่ำกว่าเป้าหมาย / ใกล้เป้า</div><div id="hdcNeedsReview" class="metric-value">—</div><div class="metric-note">รวมตัวชี้วัดที่ต้องติดตาม</div></article>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><div><p class="eyebrow">HDC SCORECARD</p><h2>ผลประเมินรายตัวชี้วัด</h2></div><span id="hdcSourceDate" class="panel-caption"></span></div>
+        <div class="filters">
+          <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="ค้นหาตัวชี้วัด" autocomplete="off"></label>
+          <select id="categoryFilter" aria-label="กรองตามกลุ่ม"><option value="all">ทุกกลุ่ม</option></select>
+          <select id="statusFilter" aria-label="กรองตามสถานะ"><option value="all">ทุกสถานะ</option><option value="pass">ผ่านเป้าหมาย</option><option value="near">ใกล้เป้า</option><option value="low">ต่ำกว่าเป้า</option><option value="missing">ไม่มีข้อมูล</option></select>
+        </div>
+        <div class="table-wrap"><table><thead><tr><th>กลุ่ม / ตัวชี้วัด</th><th>ค่า HDC</th><th>เป้าหมาย</th><th>หน่วยประเมิน</th><th>ผลประเมิน</th></tr></thead><tbody id="indicatorRows"><tr><td colspan="5" class="empty-state">กำลังโหลดข้อมูล…</td></tr></tbody></table></div>
+      </section>
+      <footer>HDC Open Data MOPH · การอัปเดตจะทำทีละงานใน GitHub Actions และคง snapshot เดิมไว้เมื่อ API ช้าหรือขัดข้อง</footer>
+    </main>
+  </div>
+</body>
+</html>
+
