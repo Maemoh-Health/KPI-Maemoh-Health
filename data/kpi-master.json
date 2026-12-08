@@ -1,0 +1,1776 @@
+[
+  {
+    "kpi_id": "S_DM_SCREEN_RISK",
+    "name": "คัดกรองเบาหวาน อายุ 35 ปีขึ้นไป",
+    "category": "NCD",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_dm_screen_risk",
+    "report_id": "323a75335033c5976566d99f5ad53b33",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/323a75335033c5976566d99f5ad53b33?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+    "definition_verified": true,
+    "note": "เกณฑ์ประเมินที่ผู้ใช้กำหนด ≥90% โดยใช้ผลงานจากรายงาน HDC · ประชากรอายุ 35 ปีขึ้นไปในเขตรับผิดชอบที่ยังไม่ป่วยเป็นเบาหวาน ได้รับการคัดกรองเบาหวาน",
+    "verified_at": "2026-10-06T02:31:38.336Z",
+    "numerator_label": "",
+    "denominator_label": "",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/323a75335033c5976566d99f5ad53b33?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_HT_SCREEN_RISK",
+    "name": "คัดกรองความดันโลหิตสูง อายุ 35 ปีขึ้นไป",
+    "category": "NCD",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_ht_screen_risk",
+    "report_id": "6833128a5d76a6afcae3e4a6af0e718c",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/6833128a5d76a6afcae3e4a6af0e718c?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+    "definition_verified": true,
+    "note": "เกณฑ์ประเมินที่ผู้ใช้กำหนด ≥90% โดยใช้ผลงานจากรายงาน HDC · ประชากรอายุ 35 ปีขึ้นไปในเขตรับผิดชอบที่ยังไม่ป่วยเป็นความดันโลหิตสูง ได้รับการคัดกรองความดันโลหิตสูง",
+    "verified_at": "2026-10-06T02:31:38.336Z",
+    "numerator_label": "",
+    "denominator_label": "",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/6833128a5d76a6afcae3e4a6af0e718c?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_DM_CONTROL",
+    "name": "ผู้ป่วยเบาหวานควบคุมน้ำตาลได้ดี",
+    "category": "NCD",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 40,
+    "source": "HDC",
+    "table": "s_dm_control",
+    "report_id": "137a726340e4dfde7bbbc5d8aeee3ac3",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/137a726340e4dfde7bbbc5d8aeee3ac3?subcatalogId=cf7d9da207c0f9a7ee6c4fe3f09f67dd",
+    "definition_verified": true,
+    "note": "สูตรหลัก F5: result/target × 100; ไม่ใช้ hba1c/target ซึ่งเป็นความครอบคลุมการตรวจ HbA1c",
+    "verified_at": "2026-10-06T02:31:38.337Z",
+    "numerator_label": "จำนวนผู้ป่วยโรคเบาหวานที่ควบคุมระดับน้ำตาลได้ดี",
+    "denominator_label": "จำนวนผู้ป่วยโรคเบาหวาน",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 40,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/137a726340e4dfde7bbbc5d8aeee3ac3?subcatalogId=cf7d9da207c0f9a7ee6c4fe3f09f67dd",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_HT_CONTROL",
+    "name": "ผู้ป่วยความดันโลหิตสูงควบคุมได้ดี",
+    "category": "NCD",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 60,
+    "source": "HDC",
+    "table": "s_ht_control",
+    "report_id": "2e3813337b6b5377c2f68affe247d5f9",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/2e3813337b6b5377c2f68affe247d5f9?subcatalogId=cf7d9da207c0f9a7ee6c4fe3f09f67dd",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "verified_at": "2026-10-06T02:31:38.337Z",
+    "numerator_label": "จำนวนผู้ป่วยโรคความดันโลหิตสูงที่ควบคุมความดันโลหิตได้ดี",
+    "denominator_label": "จำนวนผู้ป่วยโรคความดันโลหิตสูง",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 60,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/2e3813337b6b5377c2f68affe247d5f9?subcatalogId=cf7d9da207c0f9a7ee6c4fe3f09f67dd",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_HT_SCREEN_FOLLOW",
+    "name": "ติดตามยืนยันกลุ่มสงสัยความดันโลหิตสูง",
+    "category": "NCD",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 80,
+    "source": "HDC",
+    "table": "s_ht_screen_follow",
+    "report_id": "b57439ff27302ade8c38d1dd189644a4",
+    "numerator_field": "result_13",
+    "denominator_field": "target_13",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/b57439ff27302ade8c38d1dd189644a4?subcatalogId=b2b59e64c4e6c92d4b1ec16a599d882b",
+    "definition_verified": true,
+    "note": "สูตรหลัก F1: result_13/target_13 × 100 เกณฑ์ปัจจุบัน 80%; กลุ่มสงสัยป่วยช่วง ต.ค.–มิ.ย.; ไม่ใช้ยอดติดตามทั้งปีแทน cohort นี้",
+    "verified_at": "2026-10-06T02:31:38.337Z",
+    "numerator_label": "หมายถึง จำนวนประชากรใน B ที่ได้รับการตรวจติดตามยืนยันวินิจฉัยโดยทำ HBPM หรือ OBPM ภายใน 1 - 90 วัน ก่อนสิ้นปีงบประมาณ (ไม่นับซ้ำ)",
+    "denominator_label": "จำนวนประชากรอายุ 35 ปี ขึ้นไป ในเขตรับผิดชอบที่ยังไม่ได้รับการ วินิจฉัยว่าเป็นโรคความดันโลหิตสูง ได้รับการคัดกรองโรคความดันโลหิตสูงและเป็น กลุ่มสงสัยป่วยโรคความดันโลหิตสูง (สะสมตั้งแต่วันที่ 1 ตุลาคม - 30 มิถุนายน)",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 80,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/b57439ff27302ade8c38d1dd189644a4?subcatalogId=b2b59e64c4e6c92d4b1ec16a599d882b",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_EPI_COMPLETE",
+    "name": "วัคซีนครบตามเกณฑ์ เด็กอายุ 1 ปี",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_epi_complete",
+    "report_id": "28dd2c7955ce926456240b2ff0100bde",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/28dd2c7955ce926456240b2ff0100bde?subcatalogId=4df360514655f79f13901ef1181ca1c7",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "verified_at": "2026-10-06T02:31:38.338Z",
+    "numerator_label": "จำนวนเด็กอายุครบ 1 ปี ในงวดที่รายงานที่ได้รับวัคซีนแต่ละชนิดครบตามเกณฑ์ ได้แก่ BCG 1 ครั้ง HBV 3 ครั้ง (HBV แรกเกิด, HBV 2 เดือน และ HBV 6 เดือน) DTP 3 ครั้ง Hib 3 ครั้ง IPV 2 ครั้ง OPV 1 ครั้ง MMR 1 ครั้ง Rota (ครบถ้วนตามเกณฑ์)",
+    "denominator_label": "จำนวนเด็กอายุครบ 1 ปี ที่อาศัยอยู่จริงในพื้นที่รับผิดชอบทั้งหมด ในงวดที่รายงาน จากแฟ้ม Person ตามมาตรฐานโครงสร้าง 43 แฟ้ม (สถานะบุคคล Type area = 1 และ 3)",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/28dd2c7955ce926456240b2ff0100bde?subcatalogId=4df360514655f79f13901ef1181ca1c7",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_ANC5INSUR",
+    "name": "ฝากครรภ์ครบ 5 ครั้ง",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 60,
+    "source": "HDC",
+    "table": "s_anc5insur",
+    "report_id": "6db04792c4d6dab8961290cb85dc8a20",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/6db04792c4d6dab8961290cb85dc8a20",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "quarter_numerator_prefix": "result",
+    "quarter_denominator_prefix": "target",
+    "verified_at": "2026-10-06T02:31:38.338Z",
+    "numerator_label": "จำนวนหญิงตาม B ที่ฝากครรภ์คุณภาพ ครบ 5  ครั้งตามเกณฑ์ (ฐานข้อมูล 43 แฟ้ม) ANC",
+    "denominator_label": "จำนวนหญิงไทยในเขตรับผิดชอบ สิ้นสุดการตั้งครรภ์ด้วยการคลอดทั้งหมด (ฐานข้อมูล 43 แฟ้ม) LABOR (BTYPE ไม่เท่ากับ 6)\r\n",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 60,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/6db04792c4d6dab8961290cb85dc8a20",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_KPI_ANC12",
+    "name": "ฝากครรภ์ครั้งแรกภายใน 12 สัปดาห์",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 75,
+    "source": "HDC",
+    "table": "s_kpi_anc12",
+    "report_id": "1c1b8e24aff59258a806f122e264031e",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/1c1b8e24aff59258a806f122e264031e",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "quarter_numerator_prefix": "result",
+    "quarter_denominator_prefix": "target",
+    "verified_at": "2026-10-06T02:31:38.338Z",
+    "numerator_label": "จำนวนหญิงตาม B ที่ฝากครรภ์ครั้งแรกเมื่ออายุครรภ์ <= 12 สัปดาห์ (ข้อมูลจากสมุดสีชมพูบันทึกลงใน 43 แฟ้มๆ ANC)",
+    "denominator_label": "จำนวนหญิงไทยในเขตรับผิดชอบที่สิ้นสุดการตั้งครรภ์ทั้งหมด (ฐานข้อมูล 43 แฟ้ม ๆ LABOR)",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 75,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/1c1b8e24aff59258a806f122e264031e",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_POSTNATAL",
+    "name": "ดูแลหลังคลอดครบ 3 ครั้ง",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 75,
+    "source": "HDC",
+    "table": "s_postnatal",
+    "report_id": "f50124b9cbc6636272844273980ca42e",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/f50124b9cbc6636272844273980ca42e",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "quarter_numerator_prefix": "result",
+    "quarter_denominator_prefix": "target",
+    "verified_at": "2026-10-06T02:31:38.338Z",
+    "numerator_label": "จำนวนหญิงตาม B ที่ได้รับการดูแลครบ 3 ครั้งตามเกณฑ์",
+    "denominator_label": "จำนวนหญิงไทยในเขตรับผิดชอบ สิ้นสุดการตั้งครรภ์ด้วยการคลอดครบ 42 วันทั้งหมดในปีงบประมาณ (ฐานข้อมูล 43 แฟ้ม) LABOR (BTYPE ไม่เท่ากับ 6)\r\n",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 75,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/f50124b9cbc6636272844273980ca42e",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_CHILD",
+    "name": "ทารกแรกเกิดน้ำหนักน้อย",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "LOWER_BETTER",
+    "target": 7,
+    "source": "HDC",
+    "table": "s_child",
+    "report_id": "ce4f9fcd9cd41b6cb2f79b2440a6f4cc",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/ce4f9fcd9cd41b6cb2f79b2440a6f4cc",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง เกณฑ์ HDC ไม่เกิน 7% จากฟิลด์ target ระดับนิยามรายงาน ตรวจผ่าน API สำหรับปีงบประมาณ 2568–2570",
+    "verified_at": "2026-10-06T02:31:38.338Z",
+    "numerator_label": "จำนวนเด็กแรกเกิดน้ำหนักน้อยกว่า 2500 กรัม ในช่วงเวลาที่กำหนด",
+    "denominator_label": "จำนวนเด็กที่คลอดในช่วงเวลาที่กำหนด",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 7,
+        "direction": "LOWER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/ce4f9fcd9cd41b6cb2f79b2440a6f4cc",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_KPI_CHILDDEV1",
+    "name": "คัดกรองพัฒนาการเด็ก",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_kpi_childdev1",
+    "report_id": "7afc5cd38a8cc47af037cbd3613f268b",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/7afc5cd38a8cc47af037cbd3613f268b",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "summary_denominator_fields": [
+      "target1",
+      "target2",
+      "target3",
+      "target4"
+    ],
+    "summary_numerator_fields": [
+      "result1",
+      "result2",
+      "result3",
+      "result4"
+    ],
+    "verified_at": "2026-10-06T02:31:38.339Z",
+    "numerator_label": "เด็กไทยอายุ 9, 18, 30, 42 และ 60 เดือน ทุกคนที่อยู่อาศัยในพื้นที่รับผิดชอบที่ได้รับการตรวจคัดกรองพัฒนาการจริง",
+    "denominator_label": "เด็กไทยอายุ 9, 18, 30, 42 และ 60 เดือน ทุกคนที่อยู่อาศัยในพื้นที่รับผิดชอบ",
+    "quarter_numerator_prefix": "result",
+    "quarter_denominator_prefix": "target",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/7afc5cd38a8cc47af037cbd3613f268b",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_KPI_CHILDDEV2",
+    "name": "เด็กสงสัยพัฒนาการล่าช้า",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 20,
+    "source": "HDC",
+    "table": "s_kpi_childdev2",
+    "report_id": "684e99dc7538c8b1a97f19f91a100f08",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/684e99dc7538c8b1a97f19f91a100f08",
+    "definition_verified": true,
+    "note": "HDC กำหนดตรวจพบเด็กสงสัยพัฒนาการล่าช้า ≥20%; ใช้ HIGHER_BETTER ตามเกณฑ์การตรวจพบ ไม่ตีความว่าพบต่ำยิ่งดี",
+    "summary_denominator_fields": [
+      "target1",
+      "target2",
+      "target3",
+      "target4"
+    ],
+    "summary_numerator_fields": [
+      "result1",
+      "result2",
+      "result3",
+      "result4"
+    ],
+    "verified_at": "2026-10-06T02:31:38.339Z",
+    "numerator_label": "เด็กไทยอายุ 9, 18, 30, 42 และ 60 เดือน มีพัฒนาการสงสัยครั้งแรกและส่งต่อทันที(1B261+1B262)",
+    "denominator_label": "เด็กไทยอายุ 9, 18, 30, 42 และ 60 เดือน ทุกคนที่อยู่อาศัยในพื้นที่รับผิดชอบที่ได้รับการตรวจคัดกรองพัฒนาการจริง",
+    "quarter_numerator_prefix": "result",
+    "quarter_denominator_prefix": "target",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 20,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/684e99dc7538c8b1a97f19f91a100f08",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_KPI_CHILDDEV3",
+    "name": "ติดตามเด็กสงสัยพัฒนาการล่าช้า",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_kpi_childdev3",
+    "report_id": "442ce7230a27324442ae3e049041c519",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/442ce7230a27324442ae3e049041c519",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "summary_denominator_fields": [
+      "target1",
+      "target2",
+      "target3",
+      "target4"
+    ],
+    "summary_numerator_fields": [
+      "result1",
+      "result2",
+      "result3",
+      "result4"
+    ],
+    "verified_at": "2026-10-06T02:31:38.339Z",
+    "numerator_label": "เด็กไทยอายุ 9, 18, 30, 42 และ 60 เดือน มีพัฒนาการสงสัยครั้งแรก(1B261) ได้รับการติดตามภายใน 30 วัน",
+    "denominator_label": "เด็กไทยอายุ 9, 18, 30, 42 และ 60 เดือน มีพัฒนาการสงสัยครั้งแรก(1B261)",
+    "quarter_numerator_prefix": "result",
+    "quarter_denominator_prefix": "target",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/442ce7230a27324442ae3e049041c519",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_KPI_HEIGHT05",
+    "name": "เด็ก 0–5 ปี สูงดีสมส่วน",
+    "category": "โภชนาการ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 72,
+    "source": "HDC",
+    "table": "s_kpi_height05",
+    "report_id": "67e41dbb1ce5d844d49f6b7b10e30d01",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/67e41dbb1ce5d844d49f6b7b10e30d01?subcatalogId=46522b5bd1e06d24a5bd81917257a93c",
+    "definition_verified": true,
+    "note": "สูตรสูงดีสมส่วน: ผลรวม resultq1–4 / ผลรวม targetq1–4 × 100 เป้าหมาย 72%; แยกจากความครอบคลุมชั่งวัดซึ่งมีเป้าหมาย 90%",
+    "summary_denominator_fields": [
+      "targetq1",
+      "targetq2",
+      "targetq3",
+      "targetq4"
+    ],
+    "summary_numerator_fields": [
+      "resultq1",
+      "resultq2",
+      "resultq3",
+      "resultq4"
+    ],
+    "quarter_denominator_prefix": "targetq",
+    "quarter_numerator_prefix": "resultq",
+    "verified_at": "2026-10-06T02:31:38.340Z",
+    "numerator_label": "",
+    "denominator_label": "",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 72,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/67e41dbb1ce5d844d49f6b7b10e30d01?subcatalogId=46522b5bd1e06d24a5bd81917257a93c",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "count_events",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_FERROUS6_5",
+    "name": "เด็ก 6 เดือน–5 ปีได้รับธาตุเหล็ก",
+    "category": "โภชนาการ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 80,
+    "source": "HDC",
+    "table": "s_ferrous6_5",
+    "report_id": "1fe1b6263a1db45127a7841704e0ca77",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/1fe1b6263a1db45127a7841704e0ca77",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "verified_at": "2026-10-06T02:31:38.340Z",
+    "numerator_label": "จำนวนเด็กอายุ6เดือน-5ปีทั้งหมดที่มารับบริการคลินิกภูมิคุ้มกัน ได้รับยาน้ำเสริมธาตุเหล็ก",
+    "denominator_label": "จำนวนเด็กอายุ6เดือน-5ปีทั้งหมดที่มารับบริการคลินิกภูมิคุ้มกัน",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 80,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/1fe1b6263a1db45127a7841704e0ca77",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_FERROUS6_12",
+    "name": "เด็ก 6–12 ปีได้รับธาตุเหล็ก",
+    "category": "โภชนาการ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 53,
+    "source": "HDC",
+    "table": "s_ferrous6_12",
+    "report_id": "99a9ae5b11353e27cbe21d898020c3a8",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/99a9ae5b11353e27cbe21d898020c3a8",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "summary_denominator_fields": [
+      "target1",
+      "target2"
+    ],
+    "summary_numerator_fields": [
+      "result1",
+      "result2"
+    ],
+    "verified_at": "2026-10-06T02:31:38.340Z",
+    "numerator_label": "จำนวนเด็กอายุ 6-12 ปีที่ชั่งน้ำหนักวัดส่วนสูงในแฟ้ม Nutrition  ได้รับยาเม็ดเสริมธาตุเหล็ก",
+    "denominator_label": "จำนวนเด็กอายุ 6-12 ปีทั้งหมด ที่ชั่งน้ำหนักวัดส่วนสูงในแฟ้ม Nutrition",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 53,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/99a9ae5b11353e27cbe21d898020c3a8",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_NUTRITION_09",
+    "name": "น้ำหนักตามเกณฑ์อายุเด็ก 0–5 ปี",
+    "category": "โภชนาการ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_nutrition_09",
+    "report_id": "02db515d852ee58f845b58cb90b037cf",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/02db515d852ee58f845b58cb90b037cf",
+    "definition_verified": true,
+    "note": "เกณฑ์ประเมินที่ผู้ใช้กำหนด ≥90% โดยใช้ผลงานจากรายงาน HDC · เด็กอายุ 0–5 ปี 11 เดือน 29 วัน ที่ได้รับการชั่งน้ำหนักและมีน้ำหนักตามเกณฑ์อายุ (−1.5 SD ถึง +1.5 SD) ใช้เกณฑ์ 90% ตามที่แจ้ง",
+    "summary_denominator_fields": [
+      "target1_q1",
+      "target1_q2",
+      "target1_q3",
+      "target1_q4"
+    ],
+    "summary_numerator_fields": [
+      "result3_q1",
+      "result3_q2",
+      "result3_q3",
+      "result3_q4"
+    ],
+    "quarter_denominator_prefix": "target1_q",
+    "quarter_numerator_prefix": "result3_q",
+    "verified_at": "2026-10-06T02:31:38.340Z",
+    "numerator_label": "",
+    "denominator_label": "",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/02db515d852ee58f845b58cb90b037cf",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "count_events",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_NUTRITION_10",
+    "name": "เด็ก 0–5 ปีมีภาวะเตี้ย",
+    "category": "โภชนาการ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "LOWER_BETTER",
+    "target": 8.5,
+    "source": "HDC",
+    "table": "s_nutrition_10",
+    "report_id": "7190b07ced690add4560887aa2bff5ac",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/7190b07ced690add4560887aa2bff5ac",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "verified_at": "2026-10-06T02:31:38.340Z",
+    "numerator_label": "",
+    "denominator_label": "",
+    "summary_numerator_fields": [
+      "result1_q1",
+      "result1_q2",
+      "result1_q3",
+      "result1_q4"
+    ],
+    "summary_denominator_fields": [
+      "target1_q1",
+      "target1_q2",
+      "target1_q3",
+      "target1_q4"
+    ],
+    "quarter_numerator_prefix": "result1_q",
+    "quarter_denominator_prefix": "target1_q",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 8.5,
+        "direction": "LOWER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/7190b07ced690add4560887aa2bff5ac",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "count_events",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_OBESITY05",
+    "name": "เด็กปฐมวัยมีภาวะอ้วน",
+    "category": "โภชนาการ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "LOWER_BETTER",
+    "target": 10,
+    "source": "HDC",
+    "table": "s_obesity05",
+    "report_id": "d448e02a391064fe1ae015c7f8d3b26c",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/d448e02a391064fe1ae015c7f8d3b26c",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง เกณฑ์ HDC ไม่เกิน 10% จากฟิลด์ target ระดับนิยามรายงาน ตรวจผ่าน API สำหรับปีงบประมาณ 2568–2570",
+    "verified_at": "2026-10-06T02:31:38.341Z",
+    "numerator_label": "จำนวนเด็กแรกเกิด - 5 ปี ที่มีภาวะอ้วน",
+    "denominator_label": "จำนวนเด็กแรกเกิด - 5 ปี ชั่งน้ำหนักและวัดส่วนสูงทั้งหมด",
+    "quarter_numerator_prefix": "resultq",
+    "quarter_denominator_prefix": "targetq",
+    "summary_numerator_fields": [
+      "resultq1",
+      "resultq2",
+      "resultq3",
+      "resultq4"
+    ],
+    "summary_denominator_fields": [
+      "targetq1",
+      "targetq2",
+      "targetq3",
+      "targetq4"
+    ],
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 10,
+        "direction": "LOWER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/d448e02a391064fe1ae015c7f8d3b26c",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "count_events",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_THIN05",
+    "name": "เด็กปฐมวัยมีภาวะผอม",
+    "category": "โภชนาการ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "LOWER_BETTER",
+    "target": 5,
+    "source": "HDC",
+    "table": "s_thin05",
+    "report_id": "4067e70ea9a7b37cb6ecc32ec3bd686b",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/4067e70ea9a7b37cb6ecc32ec3bd686b",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง เกณฑ์ HDC ไม่เกิน 5% จากฟิลด์ target ระดับนิยามรายงาน ตรวจผ่าน API สำหรับปีงบประมาณ 2568–2570",
+    "verified_at": "2026-10-06T02:31:38.341Z",
+    "numerator_label": "จำนวนเด็กแรกเกิด - 5 ปี ที่มีภาวะผอม",
+    "denominator_label": "จำนวนเด็กแรกเกิด - 5 ปี ชั่งน้ำหนักและวัดส่วนสูงทั้งหมด",
+    "quarter_numerator_prefix": "resultq",
+    "quarter_denominator_prefix": "targetq",
+    "summary_numerator_fields": [
+      "resultq1",
+      "resultq2",
+      "resultq3",
+      "resultq4"
+    ],
+    "summary_denominator_fields": [
+      "targetq1",
+      "targetq2",
+      "targetq3",
+      "targetq4"
+    ],
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 5,
+        "direction": "LOWER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/4067e70ea9a7b37cb6ecc32ec3bd686b",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "count_events",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_KPI_FOOD",
+    "name": "เด็กอายุต่ำกว่า 6 เดือนกินนมแม่",
+    "category": "แม่และเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 50,
+    "source": "HDC",
+    "table": "s_kpi_food",
+    "report_id": "4164a7c49fcb2b8c3ccca67dcdf28bd0",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/4164a7c49fcb2b8c3ccca67dcdf28bd0?subcatalogId=1ed90bc32310b503b7ca9b32af425ae5",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "verified_at": "2026-10-06T02:31:38.341Z",
+    "numerator_label": "เด็กอายุครบ 6 เดือน ที่แม่หรือผู้เลี้ยงดู ตอบว่ากินนมแม่อย่างเดียว",
+    "denominator_label": "เด็กอายุครบ 6 เดือนในปีงบประมาณ ที่แม่หรือผู้เลี้ยงดูได้ถูกสอบถามเรื่องการกินนมแม่ ",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 50,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/4164a7c49fcb2b8c3ccca67dcdf28bd0?subcatalogId=1ed90bc32310b503b7ca9b32af425ae5",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_BREAST_SCREEN",
+    "name": "คัดกรองมะเร็งเต้านม",
+    "category": "NCD",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 70,
+    "source": "HDC",
+    "table": "s_breast_screen",
+    "report_id": "308526013808e90ce8f30d66e3b5ad82",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/308526013808e90ce8f30d66e3b5ad82?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+    "definition_verified": true,
+    "note": "เกณฑ์ประเมินที่ผู้ใช้กำหนด ≥70% โดยใช้ผลงานจากรายงาน HDC · สตรีกลุ่มเป้าหมายอายุ 30–70 ปี ได้รับการคัดกรองด้วยตนเอง (BSE) หรือโดยเจ้าหน้าที่ (CBE) ใช้ 70% เป็นเกณฑ์ขั้นต่ำของระบบจากช่วงอ้างอิง 70–80%; บางเขตกำหนดเป้าหมายรอบ 12 เดือนถึง 90%",
+    "verified_at": "2026-10-06T02:31:38.341Z",
+    "numerator_label": "จำนวนสตรีไทยอายุ 30  - 70 ปีที่ได้รับการคัดกรอง",
+    "denominator_label": "จำนวนสตรีไทยอายุ 30  - 70 ปี",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 70,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/308526013808e90ce8f30d66e3b5ad82?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_AGEING",
+    "name": "ประเมินกิจวัตรประจำวันผู้สูงอายุ",
+    "category": "ผู้สูงอายุ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 95,
+    "source": "HDC",
+    "table": "s_ageing",
+    "report_id": "953a2fc648be8ce76a8115fbb955bb51",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/953a2fc648be8ce76a8115fbb955bb51?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+    "definition_verified": true,
+    "note": "เกณฑ์ประเมินที่ผู้ใช้กำหนด ≥95% โดยใช้ผลงานจากรายงาน HDC · ผู้สูงอายุ 60 ปีขึ้นไปในเขตรับผิดชอบ ได้รับการประเมินความสามารถในการประกอบกิจวัตรประจำวันด้วย Barthel ADL",
+    "verified_at": "2026-10-06T02:31:38.341Z",
+    "numerator_label": "",
+    "denominator_label": "",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 95,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/953a2fc648be8ce76a8115fbb955bb51?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_AGED9",
+    "name": "คัดกรองผู้สูงอายุ 9 ด้าน",
+    "category": "ผู้สูงอายุ",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 80,
+    "source": "HDC",
+    "table": "s_aged9",
+    "report_id": "aa86b13e8cb60cae6c3216b7e3e5f151",
+    "numerator_field": "result",
+    "denominator_field": "target",
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/aa86b13e8cb60cae6c3216b7e3e5f151?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+    "definition_verified": true,
+    "note": "เกณฑ์ประเมินที่ผู้ใช้กำหนด ≥80% โดยใช้ผลงานจากรายงาน HDC · ผู้สูงอายุ 60 ปีขึ้นไป ได้รับการคัดกรองความถดถอยครบ 9 ด้าน (Basic/Community Screen STEP 1)",
+    "verified_at": "2026-10-06T02:31:38.341Z",
+    "numerator_label": "",
+    "denominator_label": "",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 80,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/aa86b13e8cb60cae6c3216b7e3e5f151?subcatalogId=6966b0664b89805a484d7ac96c6edc48",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_OPD_ALL",
+    "name": "ผู้รับบริการผู้ป่วยนอก (OPD)",
+    "category": "บริการ",
+    "scope": "SERVICE",
+    "unit": "ครั้ง",
+    "direction": "INFORMATION",
+    "target": null,
+    "source": "HDC",
+    "table": "s_opd_all",
+    "report_id": "92a705c26f22754d7462e9f742436b6f",
+    "numerator_field": "result",
+    "denominator_field": null,
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/92a705c26f22754d7462e9f742436b6f?subcatalogId=9d8c311d6336373d40437c4423508cad",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "verified_at": "2026-10-06T02:31:38.341Z",
+    "numerator_label": "จำนวนการใช้บริการผู้ป่วยนอก ทุกสิทธิ (ครั้ง)",
+    "denominator_label": "จำนวนการใช้บริการผู้ป่วยนอก ทุกสิทธิ (คน)",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": null,
+        "direction": "INFORMATION",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/92a705c26f22754d7462e9f742436b6f?subcatalogId=9d8c311d6336373d40437c4423508cad",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "count_events",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_DENTAL_2",
+    "name": "บริการทันตกรรม",
+    "category": "บริการ",
+    "scope": "SERVICE",
+    "unit": "ครั้ง",
+    "direction": "INFORMATION",
+    "target": null,
+    "source": "HDC",
+    "table": "s_dental_2",
+    "report_id": "1b7a1fcbcd6cc2abae4c26d17d2b7045",
+    "numerator_field": "result",
+    "denominator_field": null,
+    "rate": 100,
+    "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/1b7a1fcbcd6cc2abae4c26d17d2b7045?subcatalogId=fc73b811eb6d9206e7e5baf8ad20d7b9",
+    "definition_verified": true,
+    "note": "ตรวจสูตรและเกณฑ์จาก HDC detail API วันที่ 6 ต.ค. 2569; ไม่สร้างค่าที่ไม่มีในต้นทาง",
+    "verified_at": "2026-10-06T02:31:38.341Z",
+    "numerator_label": "",
+    "denominator_label": "",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": null,
+        "direction": "INFORMATION",
+        "source_url": "https://hdc.moph.go.th/lpg/public/standard-report-detail/1b7a1fcbcd6cc2abae4c26d17d2b7045?subcatalogId=fc73b811eb6d9206e7e5baf8ad20d7b9",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "count_events",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_EPI2_DTP4",
+    "name": "ความครอบคลุมวัคซีน DTP4 ในเด็กอายุครบ 2 ปี",
+    "category": "วัคซีนเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_epi2",
+    "report_id": "71e49e4b61aafee17761601c506d5f85",
+    "numerator_field": "dtp4_",
+    "denominator_field": "target",
+    "rate": 100,
+    "summary_numerator_fields": [
+      "dtp4_10",
+      "dtp4_11",
+      "dtp4_12",
+      "dtp4_01",
+      "dtp4_02",
+      "dtp4_03",
+      "dtp4_04",
+      "dtp4_05",
+      "dtp4_06",
+      "dtp4_07",
+      "dtp4_08",
+      "dtp4_09"
+    ],
+    "summary_denominator_fields": [
+      "target10",
+      "target11",
+      "target12",
+      "target01",
+      "target02",
+      "target03",
+      "target04",
+      "target05",
+      "target06",
+      "target07",
+      "target08",
+      "target09"
+    ],
+    "source_url": "https://opendata.moph.go.th/th/services/summary-table/4df360514655f79f13901ef1181ca1c7/s_epi2/71e49e4b61aafee17761601c506d5f85",
+    "definition_verified": true,
+    "note": "ใช้สูตรและเกณฑ์อ้างอิงจาก j-report และตรวจชื่อฟิลด์กับ HDC API ปี 2568–2570 ยอดปีรวมตัวตั้งและตัวหารรายเดือน ต.ค.–ก.ย.",
+    "numerator_label": "เด็กที่ได้รับวัคซีน DTP4",
+    "denominator_label": "เด็กอายุครบ 2 ปีในพื้นที่รับผิดชอบ",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://opendata.moph.go.th/th/services/summary-table/4df360514655f79f13901ef1181ca1c7/s_epi2/71e49e4b61aafee17761601c506d5f85",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_EPI3_JE3",
+    "name": "ความครอบคลุมวัคซีน JE3 ในเด็กอายุครบ 3 ปี",
+    "category": "วัคซีนเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_epi3",
+    "report_id": "267ce09f2a704eb7783997e25d1f18ba",
+    "numerator_field": "je3_",
+    "denominator_field": "target",
+    "rate": 100,
+    "summary_numerator_fields": [
+      "je3_10",
+      "je3_11",
+      "je3_12",
+      "je3_01",
+      "je3_02",
+      "je3_03",
+      "je3_04",
+      "je3_05",
+      "je3_06",
+      "je3_07",
+      "je3_08",
+      "je3_09"
+    ],
+    "summary_denominator_fields": [
+      "target10",
+      "target11",
+      "target12",
+      "target01",
+      "target02",
+      "target03",
+      "target04",
+      "target05",
+      "target06",
+      "target07",
+      "target08",
+      "target09"
+    ],
+    "source_url": "https://opendata.moph.go.th/th/services/summary-table/4df360514655f79f13901ef1181ca1c7/s_epi3/267ce09f2a704eb7783997e25d1f18ba",
+    "definition_verified": true,
+    "note": "ใช้สูตรและเกณฑ์อ้างอิงจาก j-report และตรวจชื่อฟิลด์กับ HDC API ปี 2568–2570 ยอดปีรวมตัวตั้งและตัวหารรายเดือน ต.ค.–ก.ย.",
+    "numerator_label": "เด็กที่ได้รับวัคซีน JE3",
+    "denominator_label": "เด็กอายุครบ 3 ปีในพื้นที่รับผิดชอบ",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://opendata.moph.go.th/th/services/summary-table/4df360514655f79f13901ef1181ca1c7/s_epi3/267ce09f2a704eb7783997e25d1f18ba",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  },
+  {
+    "kpi_id": "S_EPI5_DTP5",
+    "name": "ความครอบคลุมวัคซีน DTP5 ในเด็กอายุครบ 5 ปี",
+    "category": "วัคซีนเด็ก",
+    "scope": "AREA",
+    "unit": "%",
+    "direction": "HIGHER_BETTER",
+    "target": 90,
+    "source": "HDC",
+    "table": "s_epi5",
+    "report_id": "c47283d3c2c1e6528ddcf88c254f21b3",
+    "numerator_field": "dtp5_",
+    "denominator_field": "target",
+    "rate": 100,
+    "summary_numerator_fields": [
+      "dtp5_10",
+      "dtp5_11",
+      "dtp5_12",
+      "dtp5_01",
+      "dtp5_02",
+      "dtp5_03",
+      "dtp5_04",
+      "dtp5_05",
+      "dtp5_06",
+      "dtp5_07",
+      "dtp5_08",
+      "dtp5_09"
+    ],
+    "summary_denominator_fields": [
+      "target10",
+      "target11",
+      "target12",
+      "target01",
+      "target02",
+      "target03",
+      "target04",
+      "target05",
+      "target06",
+      "target07",
+      "target08",
+      "target09"
+    ],
+    "source_url": "https://opendata.moph.go.th/th/services/summary-table/4df360514655f79f13901ef1181ca1c7/s_epi5/c47283d3c2c1e6528ddcf88c254f21b3",
+    "definition_verified": true,
+    "note": "ใช้สูตรและเกณฑ์อ้างอิงจาก j-report และตรวจชื่อฟิลด์กับ HDC API ปี 2568–2570 ยอดปีรวมตัวตั้งและตัวหารรายเดือน ต.ค.–ก.ย.",
+    "numerator_label": "เด็กที่ได้รับวัคซีน DTP5",
+    "denominator_label": "เด็กอายุครบ 5 ปีในพื้นที่รับผิดชอบ",
+    "versions": [
+      {
+        "fiscal_year": 2568,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      },
+      {
+        "fiscal_year": 2569,
+        "target": 90,
+        "direction": "HIGHER_BETTER",
+        "source_url": "https://opendata.moph.go.th/th/services/summary-table/4df360514655f79f13901ef1181ca1c7/s_epi5/c47283d3c2c1e6528ddcf88c254f21b3",
+        "formula_ref": "legacy-fields"
+      },
+      {
+        "fiscal_year": 2570,
+        "target": null,
+        "direction": null,
+        "source_url": null,
+        "formula_ref": null
+      }
+    ],
+    "near_margin": {
+      "mode": "relative",
+      "value": 0.1
+    },
+    "tier": null,
+    "headline": false,
+    "metric_kind": "rate",
+    "owner": null,
+    "review_cycle": null,
+    "action_note": null
+  }
+]
+
