@@ -70,6 +70,7 @@ function renderExcel() {
     const term = search.value.trim().toLocaleLowerCase('th');
     const items = indicators.filter(row => (strategy.value === 'all' || String(row.strategy) === strategy.value)
       && (status.value === 'all' || row.status === status.value)
+      && (!new URLSearchParams(location.search).has('age') || ageMatch(row,new URLSearchParams(location.search).get('age')))
       && (!term || `${row.area} ${row.indicator}`.toLocaleLowerCase('th').includes(term)));
     $('resultCount').textContent = `แสดง ${items.length} จาก ${indicators.length} รายการ`;
     $('indicatorRows').innerHTML = items.length ? items.map(row => `<tr><td>ยุทธศาสตร์ที่ ${row.strategy}<div class="indicator-area">${html(row.area)}</div></td><td class="indicator-title">${html(row.indicator)}</td><td class="target-cell">${html(row.target || '—')}</td><td class="value-cell">${numberText(row.latest)}</td><td>${badge(row.status)}</td></tr>`).join('') : '<tr><td colspan="5" class="empty-state">ไม่พบตัวชี้วัดที่ตรงกับคำค้น</td></tr>';
@@ -123,7 +124,7 @@ function evaluateHdc(kpi, dataset, facilities) {
   }
   return {value,numerator,denominator,status,expected:allowed.length,complete:allowed.filter(f=>rows.some(row=>String(row.hospcode).padStart(5,'0')===f.facility_code)).length,sourceDate:dataset?.source_date};
 }
-function ageMatch(item,age){const c=item.category||'',n=item.name||'';if(age==='children')return ['วัคซีนเด็ก','โภชนาการ'].includes(c)||/เด็ก|ทารก/.test(n);if(age==='pregnancy')return c==='แม่และเด็ก'||/ตั้งครรภ์|ฝากครรภ์|ทารก|หลังคลอด/.test(n);if(age==='working')return c==='NCD'||/35 ปี|วัยทำงาน/.test(n);if(age==='elderly')return c==='ผู้สูงอายุ'||/สูงอายุ|60 ปี/.test(n);return true;}
+function ageMatch(item,age){const c=item.category||'',n=[item.name,item.indicator,item.area].filter(Boolean).join(' ');if(age==='children')return ['วัคซีนเด็ก','โภชนาการ'].includes(c)||/เด็ก|ทารก|นักเรียน|วัยเรียน|0.?-?5|6.?-?14/.test(n);if(age==='teen')return /วัยรุ่น|10.?-?14|15.?-?19|อายุน้อยกว่า 20/.test(n);if(age==='pregnancy')return c==='แม่และเด็ก'||/ตั้งครรภ์|ฝากครรภ์|มารดา|ทารก|หลังคลอด|อนามัยแม่/.test(n);if(age==='working')return c==='NCD'||/วัยทำงาน|35 ปีขึ้นไป|ประชากรอายุ|แรงงาน/.test(n);if(age==='elderly')return c==='ผู้สูงอายุ'||/สูงอายุ|60 ปีขึ้นไป/.test(n);return true;}
 function renderHdc() {
   const snapshot = state.hdc;
   const master = state.hdcMaster || [];
