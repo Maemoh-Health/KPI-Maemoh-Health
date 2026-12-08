@@ -88,7 +88,12 @@ function kpiForYear(kpi) {
 }
 function sum(values) { const nums = values.map(Number).filter(Number.isFinite); return nums.length ? nums.reduce((a,b)=>a+b,0) : null; }
 function evaluateHdc(kpi, dataset, facilities) {
+  const allowed = facilities.filter(f => f.active && (kpi.scope === 'AREA' ? f.area_unit : kpi.scope === 'SERVICE' ? f.service_unit : kpi.scope === 'QUALITY' ? (kpi.eligible_units || []).includes(f.facility_code) : true));
+  const rosterDate = facilities.reduce((latest,f) => !latest || Date.parse(f.valid_after||0)>Date.parse(latest) ? f.valid_after : latest, null);
   if (dataset && Object.hasOwn(dataset, 'value')) {
+    if (rosterDate && (!dataset.fetched_at || Date.parse(dataset.fetched_at) < Date.parse(rosterDate))) {
+      return {...dataset,value:null,status:'missing',complete:0,expected:allowed.length,scope_stale:true};
+    }
     const value = dataset.value === null || !Number.isFinite(Number(dataset.value)) ? null : Number(dataset.value);
     let status='missing';
     if(value!==null&&kpi.target!==null&&kpi.target!==undefined){
@@ -101,7 +106,6 @@ function evaluateHdc(kpi, dataset, facilities) {
     return {...dataset,value,status};
   }
   const rows = dataset?.rows || [];
-  const allowed = facilities.filter(f => f.active && (kpi.scope === 'AREA' ? f.area_unit : kpi.scope === 'SERVICE' ? f.service_unit : kpi.scope === 'QUALITY' ? (kpi.eligible_units || []).includes(f.facility_code) : true));
   let selected = rows.filter(row => !kpi.report_id || String(row.id) === String(kpi.report_id));
   let numerator = sum(selected.map(row => row[kpi.numerator_field]));
   let denominator = kpi.denominator_field ? sum(selected.map(row => row[kpi.denominator_field])) : null;
