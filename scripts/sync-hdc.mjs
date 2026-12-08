@@ -51,7 +51,9 @@ async function fetchKpi(kpi, facilities) {
   if(kpi.summary_denominator_fields)denominator=sum(kpi.summary_denominator_fields.flatMap(field=>filtered.map(row=>row[field])));
   const value=kpi.unit==='%'?(numerator===null||!denominator?null:numerator/denominator*(kpi.rate||100)):numerator;
   const present=new Set(filtered.map(row=>padCode(row.hospcode)).filter(Boolean));
-  return {value:Number.isFinite(Number(value))?value:null,numerator,denominator,row_count:filtered.length,complete:[...eligibleCodes].filter(code=>present.has(code)).length,expected:eligibleCodes.size,fetched_at:new Date().toISOString(),source_date:sourceDate(filtered),stale:false,error:null};
+  const detailFields=[...new Set(['hospcode','id','yymm','date_com','date_update',kpi.numerator_field,kpi.denominator_field,...(kpi.summary_numerator_fields||[]),...(kpi.summary_denominator_fields||[])].filter(Boolean))];
+  const unitRows=filtered.map(row=>Object.fromEntries(detailFields.filter(field=>Object.hasOwn(row,field)).map(field=>[field,row[field]])));
+  return {value:Number.isFinite(Number(value))?value:null,numerator,denominator,row_count:filtered.length,complete:[...eligibleCodes].filter(code=>present.has(code)).length,expected:eligibleCodes.size,rows:unitRows,fetched_at:new Date().toISOString(),source_date:sourceDate(filtered),stale:false,error:null};
 }
 
 async function markJob(jobId,status,errorSummary=''){
