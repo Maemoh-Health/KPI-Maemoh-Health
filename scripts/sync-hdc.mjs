@@ -53,7 +53,7 @@ async function fetchKpi(kpi, facilities) {
   const present=new Set(filtered.map(row=>padCode(row.hospcode)).filter(Boolean));
   const detailFields=[...new Set(['hospcode','id','yymm','date_com','date_update',kpi.numerator_field,kpi.denominator_field,...(kpi.summary_numerator_fields||[]),...(kpi.summary_denominator_fields||[])].filter(Boolean))];
   const unitRows=filtered.map(row=>Object.fromEntries(detailFields.filter(field=>Object.hasOwn(row,field)).map(field=>[field,row[field]])));
-  return {value:Number.isFinite(Number(value))?value:null,numerator,denominator,row_count:filtered.length,complete:[...eligibleCodes].filter(code=>present.has(code)).length,expected:eligibleCodes.size,rows:unitRows,fetched_at:new Date().toISOString(),source_date:sourceDate(filtered),stale:false,error:null};
+  return {value:Number.isFinite(Number(value))?value:null,numerator,denominator,row_count:filtered.length,complete:[...eligibleCodes].filter(code=>present.has(code)).length,expected:eligibleCodes.size,rows:unitRows,facility_codes:[...eligibleCodes].sort(),facility_roster_version:facilities[0]?.roster_version||null,fetched_at:new Date().toISOString(),source_date:sourceDate(filtered),stale:false,error:null};
 }
 
 async function markJob(jobId,status,errorSummary=''){
