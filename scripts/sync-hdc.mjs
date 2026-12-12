@@ -14,7 +14,11 @@ const headers = {apikey:key, Authorization:`Bearer ${key}`, 'Content-Type':'appl
 const rest = async (table, query = '', init = {}) => {
   const response = await fetch(`${apiUrl}/rest/v1/${table}${query ? `?${query}` : ''}`, { ...init, headers:{...headers, ...(init.headers||{})}, signal:AbortSignal.timeout(30000) });
   if (!response.ok) throw new Error(`${table} HTTP ${response.status}: ${(await response.text()).slice(0,400)}`);
-  return response.status===204 ? null : response.json();
+  if(response.status===204)return null;
+  const raw=await response.text();
+  if(!raw.trim())return null;
+  try{return JSON.parse(raw);}
+  catch{throw new Error(`${table} returned invalid JSON`);}
 };
 const delay = ms => new Promise(resolve=>setTimeout(resolve,ms));
 const num = value => { if(value===null||value===undefined||String(value).trim()==='')return null; const n=Number(String(value).replace(/,/g,'')); return Number.isFinite(n)?n:null; };
