@@ -26,12 +26,27 @@ async function fetchKpi(kpi, facilities) {
   const rows=[]; let expected=null;
   for(let offset=0; offset<100000; offset+=10000){
     let decoded;
-    for(let attempt=0;attempt<3;attempt++){
+    const retryDelays=[5000,15000,30000];
+    for(let attempt=0;attempt<4;attempt++){
       try{
-        const response=await fetch(HDC_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tableName:kpi.table,year:String(FY),province:PROVINCE,type:'json',limit:10000,offset}),signal:AbortSignal.timeout(45000)});
-        if(!response.ok)throw new Error(`HDC HTTP ${response.status}`);
-        decoded=await response.json(); break;
-      }catch(error){ if(attempt===2)throw error; await delay((attempt+1)*4000); }
+        const response=await fetch(HDC_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tableName:kpi.table,year:String(FY),province:PROVINCE,type:'json',limit:10000,offset}),signal:AbortSignal.timeout(60000)});
+        if(!response.ok){
+          const detail=(await response.text()).slice(0,240);
+          const error=new Error(`HDC HTTP ${response.status}${detail?`: ${detail}`:''}`);
+          if(response.status<500&&response.status!==429)throw Object.assign(error,{noRetry:true});
+          const retryAfter=Number(response.headers.get('retry-after'));
+          if(Number.isFinite(retryAfter)&&retryAfter>0)error.retryAfter=Math.min(retryAfter,60)*1000;
+          throw error;
+        }
+        const raw=await response.text();
+        if(!raw.trim())throw new Error('HDC ตอบกลับว่าง');
+        try{decoded=JSON.parse(raw);}
+        catch{throw new Error('HDC ส่ง JSON ไม่สมบูรณ์หรือข้อมูลขาดช่วง');}
+        break;
+      }catch(error){
+        if(error.noRetry||attempt===3)throw error;
+        await delay(error.retryAfter??retryDelays[attempt]);
+      }
     }
     const page=Array.isArray(decoded)?decoded:decoded.data;
     if(!Array.isArray(page))throw new Error('HDC ส่งรูปแบบข้อมูลที่ไม่รู้จัก');
