@@ -174,7 +174,8 @@ async function loadQueue() {
   if (!job) { $('jobStatus').textContent='ยังไม่มีงาน'; return; }
   $('jobStatus').textContent = ({queued:'เข้าคิวแล้ว',running:'กำลังอัปเดต',succeeded:'อัปเดตสำเร็จ',partial:'อัปเดตบางส่วน',failed:'อัปเดตไม่สำเร็จ'})[job.status] || job.status;
   $('syncHeadline').textContent = ({queued:'รับคำขอแล้ว กำลังรอ worker',running:'กำลังดึงข้อมูลจาก HDC',succeeded:'อัปเดตข้อมูลสำเร็จ',partial:'อัปเดตได้บางส่วน',failed:'รอบอัปเดตมีข้อผิดพลาด'})[job.status] || 'สถานะคิว HDC';
-  $('syncDetail').textContent = job.error_summary || `ส่งคำขอเมื่อ ${new Date(job.requested_at).toLocaleString('th-TH',{timeZone:'Asia/Bangkok'})} · หน้านี้ยังแสดง snapshot ล่าสุด`;
+  const queuedHint=job.status==='queued'?' · worker ตรวจคิวทุก 5 นาที (อาจช้ากว่านี้เมื่อ HDC ตอบช้า)':'';
+  $('syncDetail').textContent = job.error_summary || `ส่งคำขอเมื่อ ${new Date(job.requested_at).toLocaleString('th-TH',{timeZone:'Asia/Bangkok'})}${queuedHint} · หน้านี้ยังแสดง snapshot ล่าสุด`;
 }
 async function requestRefresh() {
   const button=$('refreshButton');
@@ -199,7 +200,7 @@ async function main() {
     const [snapshot,master,facilities]=await Promise.all([getSnapshot('hdc','data/hdc-snapshot.json'),readJson('data/kpi-master.json'),readJson('data/facilities.json')]);
     state.hdc=snapshot; state.hdcMaster=master; state.facilities=facilities; renderHdc(); await loadQueue();
     $('refreshButton').addEventListener('click',requestRefresh);
-    setInterval(async()=>{await loadQueue();if(state.queue?.status==='succeeded') { const next=await getSnapshot('hdc','data/hdc-snapshot.json'); if(next.fetched_at!==state.hdc.fetched_at){state.hdc=next;renderHdc();} }},30000);
+    setInterval(async()=>{await loadQueue();if(['succeeded','partial'].includes(state.queue?.status)) { const next=await getSnapshot('hdc','data/hdc-snapshot.json'); if(next.fetched_at!==state.hdc.fetched_at){state.hdc=next;renderHdc();} }},30000);
   }
 }
 main().catch(error=>{console.error(error);const target=$('indicatorRows');if(target)target.innerHTML=`<tr><td colspan="5" class="empty-state">โหลดข้อมูลไม่สำเร็จ: ${html(error.message)}</td></tr>`;setStatus('sourceStatus','โหลดข้อมูลไม่สำเร็จ','error');});
